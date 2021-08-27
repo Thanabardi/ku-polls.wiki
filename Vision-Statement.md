@@ -1,6 +1,6 @@
 # Vision Statement
 
-For the KU community who want to conduct surveys and polls that have a useful use in providing input for making decisions, planning events, and learning other’s preferences and ideas.    
+For the KU community who want to conduct surveys and polls that are useful in providing input for making decisions, planning events, and learning other’s preferences and ideas.    
 
 The KU-Polls is an online polling tool that has a simple procedure for creating polls, and allows everyone to see the results of a poll or survey.    
 
